@@ -43,12 +43,12 @@ Target length: 300 to 600 words, about a 2-minute read. One primary CTA.
 Adding a single example to a few-shot prompt dropped accuracy from 87% to 74% in my experiments. Two examples fixed it. Prompt format mattered five times more than which examples I picked.
 
 ## Your Prompt Template Matters More Than Your Examples
-I ran 140 controlled experiments on a small open model. The template moved accuracy by up to 41 points, while correct labels moved it by about 1. [Read the full experiment →](https://jorshimayor.is-a.dev/work)
+I ran 140 controlled experiments on a small open model. The template moved accuracy by up to 41 points, while correct labels moved it by about 1. [Read the full experiment →](https://jorshimayor.com/work)
 
 ## Optimistic Vs ZK Rollups, Without The Tribalism
-How each proves the chain is correct, why withdrawals take different times, and when each fits your dApp. [Compare the two rollup types →](https://jorshimayor.is-a.dev/work)
+How each proves the chain is correct, why withdrawals take different times, and when each fits your dApp. [Compare the two rollup types →](https://jorshimayor.com/work)
 
 ## Postgres "Too Many Connections" At 3am
-Five fixes in order, from closing idle sessions to pooling with PgBouncer, and why raising the limit is the last resort. [See the five fixes →](https://jorshimayor.is-a.dev/work)
+Five fixes in order, from closing idle sessions to pooling with PgBouncer, and why raising the limit is the last resort. [See the five fixes →](https://jorshimayor.com/work)
 
 Next week: my first Noir circuit, including the bug that proved the wrong thing. Reply if you want the code.

@@ -8,7 +8,7 @@ secondary_keywords: [first depositor attack, virtual shares, dead shares, share 
 user_need: Explain It
 domain: Web3
 outline: outlines/erc4626-inflation-attack-defences.outline.md
-canonical_url: TBC (Hashnode or jorshimayor.is-a.dev/blog)
+canonical_url: TBC (Hashnode or jorshimayor.com/blog)
 last_verified: 9 November 2026
 ---
 
@@ -279,4 +279,4 @@ If you're deploying, the checklist is the mirror image. Offset override present.
 
 The ERC-4626 inflation attack is arithmetic. One ratio, one rounding rule, one way to move the denominator without touching the numerator. The defence is arithmetic too. Dead shares put a floor under the supply. Virtual shares with a real offset make the donation cost more than it returns. Internal accounting stops the donation counting at all. Reverting on zero shares does none of those things.
 
-Pick one, run the attack against your own vault before mainnet, and read the deploy script as carefully as the contract, because the expensive incidents on the timeline were configuration errors in code that had been live for years. The test suite is [on GitHub](https://github.com/jorshimayor), and there are [more Web3 security write-ups](https://jorshimayor.is-a.dev/work) on the site.
+Pick one, run the attack against your own vault before mainnet, and read the deploy script as carefully as the contract, because the expensive incidents on the timeline were configuration errors in code that had been live for years. The test suite is [on GitHub](https://github.com/jorshimayor), and there are [more Web3 security write-ups](https://jorshimayor.com/work) on the site.

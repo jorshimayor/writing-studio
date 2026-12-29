@@ -21,7 +21,7 @@ Run them all:
 
 ```bash
 python3 scripts/outline_check.py examples/outlines/*.outline.md \
-  --site "jorshimayor.is-a.dev, jorshimayor.hashnode.dev, jorshimayor.substack.com, youtube.com/@jorshimayor, github.com/jorshimayor" --strict
+  --site "jorshimayor.com, jorshimayor.hashnode.dev, jorshimayor.substack.com, youtube.com/@jorshimayor, github.com/jorshimayor" --strict
 ```
 
 Fill-in templates for each channel live in [`../templates/`](../templates/): `article.md`, `substack-post.md`, `newsletter-issue.md` and `youtube-package.md`.

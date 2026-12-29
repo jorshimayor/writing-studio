@@ -72,7 +72,7 @@ status: example
 - Purpose: use cases.
 - Key points: ZK rollups, private identity and credentials, zkVMs proving general programs, zkML. One sentence each with a real project.
 - Keywords: zk-SNARK
-- Links: [my Web3 projects](https://jorshimayor.is-a.dev/projects)
+- Links: [my Web3 projects](https://jorshimayor.com/projects)
 
 ### H2: What Are the Limits of Zero-Knowledge Proofs?
 - Purpose: balanced view.
@@ -81,13 +81,13 @@ status: example
 ### H2: Where To Go Next With Zero-Knowledge Proofs
 - Purpose: next step and CTA.
 - Key points: point to the Explain It piece on zk-SNARKs, and to Circom or Noir for a first circuit.
-- Links: [Noir documentation](https://noir-lang.org/docs), [more of my technical writing](https://jorshimayor.is-a.dev/work), [the newsletter](https://jorshimayor.substack.com)
+- Links: [Noir documentation](https://noir-lang.org/docs), [more of my technical writing](https://jorshimayor.com/work), [the newsletter](https://jorshimayor.substack.com)
 
 ## Internal links
 | Anchor text | URL | Section |
 |---|---|---|
-| my Web3 projects | https://jorshimayor.is-a.dev/projects | Who Uses Zero-Knowledge Proofs |
-| more of my technical writing | https://jorshimayor.is-a.dev/work | Where To Go Next |
+| my Web3 projects | https://jorshimayor.com/projects | Who Uses Zero-Knowledge Proofs |
+| more of my technical writing | https://jorshimayor.com/work | Where To Go Next |
 | the newsletter | https://jorshimayor.substack.com | Where To Go Next |
 
 ## Sources

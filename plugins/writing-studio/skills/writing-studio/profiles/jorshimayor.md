@@ -1,6 +1,6 @@
 # Profile: jorshimayor
 
-Default profile. All links come from [jorshimayor.is-a.dev](https://jorshimayor.is-a.dev).
+Default profile. All links come from [jorshimayor.com](https://jorshimayor.com).
 
 ## Brand
 
@@ -20,9 +20,9 @@ Default profile. All links come from [jorshimayor.is-a.dev](https://jorshimayor.
 
 | Channel | URL | Default CTA |
 |---|---|---|
-| Website and portfolio | https://jorshimayor.is-a.dev | See more of my work |
-| Blog (on my site) | https://jorshimayor.is-a.dev/blog | Read the next deep dive |
-| Hashnode (current articles) | https://jorshimayor.hashnode.dev | Read the next deep dive |
+| Website and portfolio | https://jorshimayor.com | See more of my work |
+| Blog (on my site) | https://jorshimayor.com/blog | Read the next deep dive |
+| Hashnode (mirror) | https://jorshimayor.hashnode.dev | Read the next deep dive |
 | Substack (newsletter) | https://jorshimayor.substack.com | Subscribe for new deep dives and experiments |
 | YouTube | https://www.youtube.com/@jorshimayor | Watch the full walkthrough |
 | GitHub | https://github.com/jorshimayor | Clone the code |
@@ -32,17 +32,17 @@ Default profile. All links come from [jorshimayor.is-a.dev](https://jorshimayor.
 **Site domains for internal links** (pass all of them to `--site`):
 
 ```
-jorshimayor.is-a.dev, jorshimayor.hashnode.dev, jorshimayor.substack.com, youtube.com/@jorshimayor, github.com/jorshimayor
+jorshimayor.com, jorshimayor.hashnode.dev, jorshimayor.substack.com, youtube.com/@jorshimayor, github.com/jorshimayor
 ```
 
-The /blog page on the website has no posts yet, and articles currently live on Hashnode. When a piece is published in both places, ask which URL is canonical.
+The blog on the website carries the articles and Hashnode mirrors them. Each website post names itself as the canonical URL, so set the Hashnode copy's canonical to `https://jorshimayor.com/blog/<slug>`.
 
 ## Linkable assets
 
 Use these for internal links and next-step CTAs. Add new pieces as they're published.
 
-- Portfolio of articles and videos by category: https://jorshimayor.is-a.dev/work
-- Projects with code: https://jorshimayor.is-a.dev/projects
+- Portfolio of articles and videos by category: https://jorshimayor.com/work
+- Projects with code: https://jorshimayor.com/projects
 - AI engineering series code: https://github.com/jorshimayor/AI-Engineering-Flow_Research
 - Writing Studio (my all-in-one Web3 writing skill): https://github.com/jorshimayor/writing-studio
 

@@ -53,7 +53,7 @@ status: template
 - Purpose: context and the obstacle.
 - Key points: <your background, why you started, what felt impossible>.
 - Keywords: learning zero-knowledge proofs; ZK developer
-- Links: [my developer background and projects](https://jorshimayor.is-a.dev/projects)
+- Links: [my developer background and projects](https://jorshimayor.com/projects)
 
 ### H2: What I Tried (and What Failed)
 - Purpose: honest attempts.
@@ -73,14 +73,14 @@ status: template
 ### H2: Lessons From Learning Zero-Knowledge Proofs You Can Apply
 - Purpose: transferable lesson and a first step.
 - Key points: <three lessons>; first step this week: write one tiny circuit and test it.
-- Links: [the newsletter](https://jorshimayor.substack.com), [more of my writing](https://jorshimayor.is-a.dev/work)
+- Links: [the newsletter](https://jorshimayor.substack.com), [more of my writing](https://jorshimayor.com/work)
 
 ## Internal links
 | Anchor text | URL | Section |
 |---|---|---|
-| my developer background and projects | https://jorshimayor.is-a.dev/projects | Where It Started |
+| my developer background and projects | https://jorshimayor.com/projects | Where It Started |
 | the newsletter | https://jorshimayor.substack.com | Lessons |
-| more of my writing | https://jorshimayor.is-a.dev/work | Lessons |
+| more of my writing | https://jorshimayor.com/work | Lessons |
 
 ## Sources
 - https://noir-lang.org/docs

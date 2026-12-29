@@ -82,14 +82,14 @@ status: example
 ### H2: What To Do if PostgreSQL Still Hits Too Many Connections
 - Purpose: escalation.
 - Key points: collect pg_stat_activity snapshots and app pool metrics, check the provider's connection limits, ask the community with that data.
-- Links: [more debugging write-ups](https://jorshimayor.is-a.dev/work), [the newsletter](https://jorshimayor.substack.com), [my projects](https://jorshimayor.is-a.dev/projects)
+- Links: [more debugging write-ups](https://jorshimayor.com/work), [the newsletter](https://jorshimayor.substack.com), [my projects](https://jorshimayor.com/projects)
 
 ## Internal links
 | Anchor text | URL | Section |
 |---|---|---|
-| more debugging write-ups | https://jorshimayor.is-a.dev/work | What To Do |
+| more debugging write-ups | https://jorshimayor.com/work | What To Do |
 | the newsletter | https://jorshimayor.substack.com | What To Do |
-| my projects | https://jorshimayor.is-a.dev/projects | What To Do |
+| my projects | https://jorshimayor.com/projects | What To Do |
 
 ## Sources
 - https://www.postgresql.org/docs/current/runtime-config-connection.html (max_connections default and restart requirement)

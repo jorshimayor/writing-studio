@@ -70,13 +70,13 @@ status: example
 ### H2: When Should You Choose an Optimistic or ZK Rollup?
 - Purpose: conditional guidance.
 - Key points: choose optimistic if..., choose ZK if..., or deploy on both when users are split. No universal winner.
-- Links: [my Web3 projects](https://jorshimayor.is-a.dev/projects), [the newsletter](https://jorshimayor.substack.com)
+- Links: [my Web3 projects](https://jorshimayor.com/projects), [the newsletter](https://jorshimayor.substack.com)
 
 ## Internal links
 | Anchor text | URL | Section |
 |---|---|---|
 | my ticketing dApp | https://github.com/jorshimayor/ticketing-dapp | What Factors Should Decide |
-| my Web3 projects | https://jorshimayor.is-a.dev/projects | When Should You Choose |
+| my Web3 projects | https://jorshimayor.com/projects | When Should You Choose |
 | the newsletter | https://jorshimayor.substack.com | When Should You Choose |
 
 ## Sources

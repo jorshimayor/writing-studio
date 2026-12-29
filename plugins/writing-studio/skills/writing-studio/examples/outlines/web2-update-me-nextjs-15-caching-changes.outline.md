@@ -64,18 +64,18 @@ status: example
 - Purpose: practical impact.
 - Key points: more requests to APIs and databases, possibly slower pages, but fresher data and fewer stale-cache bugs. How to check whether your routes are affected.
 - Keywords: fetch caching
-- Links: [my projects](https://jorshimayor.is-a.dev/projects)
+- Links: [my projects](https://jorshimayor.com/projects)
 
 ### H2: How To Restore Caching in Next.js 15 Where You Need It
 - Purpose: what to do next.
 - Key points: opt GET Route Handlers back in with a static route config such as export const dynamic = 'force-static'; opt individual fetch calls into caching; tune the client router cache with the experimental staleTimes flag.
-- Links: [the Next.js caching docs](https://nextjs.org/docs/app/building-your-application/caching), [more upgrade notes](https://jorshimayor.is-a.dev/work), [the newsletter](https://jorshimayor.substack.com)
+- Links: [the Next.js caching docs](https://nextjs.org/docs/app/building-your-application/caching), [more upgrade notes](https://jorshimayor.com/work), [the newsletter](https://jorshimayor.substack.com)
 
 ## Internal links
 | Anchor text | URL | Section |
 |---|---|---|
-| my projects | https://jorshimayor.is-a.dev/projects | What It Means |
-| more upgrade notes | https://jorshimayor.is-a.dev/work | How To Restore Caching |
+| my projects | https://jorshimayor.com/projects | What It Means |
+| more upgrade notes | https://jorshimayor.com/work | How To Restore Caching |
 | the newsletter | https://jorshimayor.substack.com | How To Restore Caching |
 
 ## Sources

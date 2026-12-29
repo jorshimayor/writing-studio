@@ -107,4 +107,4 @@ Newsletter: <url>
 4. Back half: testing, verifying on a block explorer, common errors
 
 **Description:** Deploy an ERC-20 token to a testnet with Foundry and OpenZeppelin, without ever putting your private key on the command line.
-Full article: https://jorshimayor.is-a.dev/work · Code: https://github.com/jorshimayor
+Full article: https://jorshimayor.com/work · Code: https://github.com/jorshimayor

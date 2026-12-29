@@ -81,14 +81,14 @@ status: example
 ### H2: How To Verify Your ERC-20 Token Deployment
 - Purpose: confirm it worked, then next steps.
 - Key points: check the contract on a block explorer, add the token to a wallet, troubleshoot common errors (insufficient funds, wrong chain ID).
-- Links: [the video version](https://www.youtube.com/@jorshimayor), [my fractional NFT project](https://github.com/jorshimayor/fractionalize-nft), [more Web3 guides](https://jorshimayor.is-a.dev/work)
+- Links: [the video version](https://www.youtube.com/@jorshimayor), [my fractional NFT project](https://github.com/jorshimayor/fractionalize-nft), [more Web3 guides](https://jorshimayor.com/work)
 
 ## Internal links
 | Anchor text | URL | Section |
 |---|---|---|
 | the video version | https://www.youtube.com/@jorshimayor | How To Verify |
 | my fractional NFT project | https://github.com/jorshimayor/fractionalize-nft | How To Verify |
-| more Web3 guides | https://jorshimayor.is-a.dev/work | How To Verify |
+| more Web3 guides | https://jorshimayor.com/work | How To Verify |
 
 ## Sources
 - https://book.getfoundry.sh/
