@@ -66,7 +66,7 @@ The zero-shares case is the dramatic one, but it hides something. Change the vic
 
 The missing 2,500 went to the attacker's share, which is now also worth 12,500 against a cost of 10,000. The victim received shares, the transaction looked normal, and they still lost 16.7% of their deposit. A first depositor attack does not need the zero.
 
-![A 15,000 token deposit into the inflated vault: 15,000 × 1 / 10,000 = 1.4999 (highlighted) mints 1 share (circled, noted '0.4999 never minted'), leaving 2 shares over 25,000 tokens, so each share is worth 12,500 and 2,500 moves from the victim to the attacker](images/v2/erc4626-inflation-attack/share-rounding.png)
+![A 15,000 token deposit into the inflated vault: 15,000 × 1 / 10,000 = 1.4999 mints 1 share (circled, noted '0.4999 never minted'), leaving 2 shares over 25,000 tokens, so each share is worth 12,500 and 2,500 moves from the victim to the attacker](images/v2/erc4626-inflation-attack/share-rounding.png)
 
 Every ERC-4626 inflation attack defence below changes one term of that formula. Keep the formula in view and the trade-offs explain themselves.
 
@@ -119,7 +119,7 @@ In my run the default vault gave the victim 1 share and returned 6,333 of their 
 
 Each step of offset multiplies the attacker's cost by 10. OpenZeppelin's own charts use 3 and 6. With offset 6 the victim in my run got 1,799,999 shares and lost 0.003 tokens, while the attacker lost 5,000 of their 10,000. Nothing is locked at deployment, the override is one function, and the share token simply gets six extra decimals.
 
-![Virtual shares defence with offset 6: 10^6 virtual shares and 1 virtual asset (highlighted) make the 9,000 deposit mint 1,799,999 shares, and the attacker redeems about 5,000 of the 10,000 donated; the victim loses 0.003 tokens and the attacker loses 5,000](images/v2/erc4626-inflation-attack/defence-virtual-shares.png)
+![Virtual shares defence with offset 6: 10^6 virtual shares and 1 virtual asset make the 9,000 deposit mint 1,799,999 shares, and the attacker redeems about 5,000 of the 10,000 donated; the victim loses 0.003 tokens and the attacker loses 5,000](images/v2/erc4626-inflation-attack/defence-virtual-shares.png)
 
 The trade-offs are small but real. The virtual shares take a sliver of yield that no one can redeem. Under losses, the virtual asset can make exits slightly off. Auditors sometimes need the maths explained. None of that compares with leaving the default in place and calling the ERC-4626 inflation attack handled.
 
@@ -169,7 +169,7 @@ Internal accounting also says nothing about rounding when supply is tiny, so pai
 
 Three ERC-4626 inflation attack defences, three different costs. Here they are side by side.
 
-![Three ERC-4626 inflation attack defences that hold, each changing one highlighted term of the share formula: dead shares add 1,000 burned shares to supply, virtual shares add 10^offset shares and 1 asset, internal accounting replaces total assets with accounted assets; the attacker loses 9,990, 5,000 and 10,000 respectively](images/v2/erc4626-inflation-attack/defences-formula.png)
+![Three ERC-4626 inflation attack defences that hold, each changing one term of the share formula: dead shares add 1,000 burned shares to supply, virtual shares add 10^offset shares and 1 asset, internal accounting replaces total assets with accounted assets; the attacker loses 9,990, 5,000 and 10,000 respectively](images/v2/erc4626-inflation-attack/defences-formula.png)
 
 ## Which ERC-4626 Inflation Attack Defence Should You Use?
 

@@ -31,7 +31,7 @@ STORY_CSS = """
 .scene{position:relative;height:230px;display:flex;align-items:flex-end;justify-content:center}
 .ledger{margin-top:auto;border-top:1px dashed #d6d5cf;padding-top:10px;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font:500 14px var(--mono)}
 .ledger dt{color:var(--ink3)} .ledger dd{text-align:right;font-weight:700}
-.eq{font:600 14px var(--mono);color:var(--ink);background:#f6f5f1;border-radius:10px;padding:8px 10px;text-align:center}
+.eq{font:500 14px var(--mono);color:var(--ink2);background:#f6f5f1;border-radius:10px;padding:8px 10px;text-align:center}
 """
 
 
@@ -87,7 +87,7 @@ DEF_CSS = """
 .def .lab{font:700 12px var(--mono);letter-spacing:.1em;color:var(--ink3)}
 .def h3{font:800 25px/1.05 var(--display);letter-spacing:-.03em;margin-top:6px}
 .def .scene{height:250px;display:flex;align-items:flex-end;justify-content:center;gap:12px;position:relative}
-.formula{font:600 14.5px/1.6 var(--mono);background:#f6f5f1;border-radius:12px;padding:10px 12px}
+.formula{font:500 14.5px/1.6 var(--mono);color:var(--ink2);background:#f6f5f1;border-radius:12px;padding:10px 12px}
 .out{display:grid;grid-template-columns:auto 1fr;gap:8px 10px;align-items:center;font:500 16px var(--ui);border-top:1px dashed #d6d5cf;padding-top:12px}
 .out b{font:700 14px var(--mono);text-align:right}
 .ok{color:#0f7a54}
@@ -181,7 +181,7 @@ CARD_CSS = """
 .lab{font:700 12px var(--mono);letter-spacing:.1em;color:var(--ink3);text-transform:uppercase}
 .pane h3{font:700 20px/1.2 var(--head)}
 .state{display:flex;flex-wrap:wrap;gap:8px}
-.calc{font:600 17px/1.5 var(--mono);background:#f6f5f1;border-radius:12px;padding:12px 14px}
+.calc{font:500 17px/1.5 var(--mono);color:var(--ink2);background:#f6f5f1;border-radius:12px;padding:12px 14px}
 .calc small{display:block;font:500 13px var(--mono);color:var(--ink3);margin-bottom:4px}
 .res{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
 .who{display:grid;grid-template-columns:1fr 1fr;gap:12px}
@@ -287,7 +287,7 @@ def non_defence():
     page = figure(KICK + " · the non-defence", "Reverting on zero shares doesn't fix it",
                   "Below the inflated share price every deposit reverts, so theft becomes denial of service. "
                   "<strong>Above it the check passes and the partial loss goes through.</strong>",
-                  body, RUN, CARD_CSS)
+                  body, RUN.replace("9,000 token victim deposit", "victim deposits of 9,000 and 15,000 tokens"), CARD_CSS)
     render(page, f"{OUT}/non-defence-revert-on-zero.png")
 
 
@@ -312,7 +312,7 @@ def share_rounding():
     page = figure(KICK, "The 15,000 token deposit: where the 2,500 goes",
                   "A deposit bigger than the donation still gets a share, but rounding throws away the fraction. "
                   "<strong>Both shares end up worth 12,500, so 2,500 moves from victim to attacker.</strong>",
-                  f'<div class="three">{p1}{p2}{p3}</div>', RUN + " Coins: one per 1,000 tokens.", css)
+                  f'<div class="three">{p1}{p2}{p3}</div>', RUN.replace("9,000 token victim", "15,000 token victim") + " Coins: one per 1,000 tokens.", css)
     render(page, f"{OUT}/share-rounding.png")
 
 

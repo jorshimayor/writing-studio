@@ -89,10 +89,20 @@ def shoot(html_path, png_path, w, h, scale=1, tries=3):
     raise RuntimeError(f"Chrome failed to render {html_path} after {tries} tries (exit {r.returncode})")
 
 
+def _swipe():
+    """The highlighter behind .hl and the wordmark. Leave "highlight" empty in the brand file to
+    turn it off: .hl is then plain bold ink."""
+    if not B["highlight"]:
+        return ""
+    return (".wm span{background:linear-gradient(transparent 58%,var(--hl) 58%,var(--hl) 92%,transparent 92%)}\n"
+            ".hl{background:linear-gradient(100deg,transparent 1%,var(--hl) 3%,var(--hl) 97%,transparent 99%) 0 70%/100% 42% no-repeat;"
+            "padding:0 .08em;-webkit-box-decoration-break:clone}")
+
+
 def _build_css():
     return f"""
 :root{{--paper:{B["paper"]};--ink:{B["ink"]};--ink2:{B["ink2"]};--ink3:{B["ink3"]};--line:#e4e3dd;--card:#ffffff;
---blue:{B["blue"]};--orange:{B["orange"]};--hl:{B["highlight"]};--red:{B["marker"]};--btint:{VIC_TINT};--otint:{ATT_TINT};
+--blue:{B["blue"]};--orange:{B["orange"]};--hl:{B["highlight"] or "transparent"};--red:{B["marker"]};--btint:{VIC_TINT};--otint:{ATT_TINT};
 --display:{B["font_display"]};--head:{B["font_head"]};--ui:{B["font_text"]};--mono:{B["font_mono"]};--hand:{B["font_hand"]}}}
 *{{box-sizing:border-box;margin:0;padding:0}}
 html,body{{width:{WIDTH}px;background:#ff00ff}}
@@ -109,10 +119,10 @@ h1{{font:800 44px/1.02 var(--display);letter-spacing:-.035em;margin-top:14px;max
 .foot{{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-top:28px;padding-top:14px;border-top:1px solid var(--line)}}
 .src{{font:400 15px/1.45 var(--ui);color:var(--ink3);max-width:900px}}
 .wm{{font:800 17px/1 var(--display);letter-spacing:-.03em;color:var(--ink)}}
-.wm span{{background:linear-gradient(transparent 58%,var(--hl) 58%,var(--hl) 92%,transparent 92%)}}
 .card{{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:0 1px 0 var(--line),0 12px 28px -22px rgba(11,11,11,.35)}}
 .mono{{font-family:var(--mono)}}
-.hl{{background:linear-gradient(100deg,transparent 1%,var(--hl) 3%,var(--hl) 97%,transparent 99%) 0 70%/100% 42% no-repeat;padding:0 .08em;-webkit-box-decoration-break:clone}}
+.hl{{color:var(--ink);font-weight:700}}
+{_swipe()}
 .circ{{position:relative;display:inline-block}}
 .circ::before,.circ::after{{content:"";position:absolute;inset:-12px -14px;border:3px solid var(--red);border-radius:50%;transform:rotate(-4deg);pointer-events:none}}
 .circ::after{{inset:-9px -17px;transform:rotate(3deg);opacity:.7}}

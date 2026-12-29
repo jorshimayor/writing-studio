@@ -48,7 +48,7 @@ A figure earns its place when it shows something words can't do as quickly: a fl
 | Card | `class="card"` | A panel, a step, an option |
 | Pill | `class="pill"`, `pill vic`, `pill att`, `pill ok` | State, a value, a tag |
 | Stamp | `class="stamp"` | A verdict: holds, leaks, broken, reverts |
-| Highlight | `class="hl"` | The word or term that matters |
+| Highlight | `class="hl"` | The word or term that matters. Set `highlight` to `""` in the brand file for bold ink with no colour |
 | Circle and note | `class="circ"`, `class="note"` | The annotation layer below |
 | Coins and vault | `coins(n, "vic" or "att")`, `vault([stacks])`, `mini_vault()` | Balances, deposits, who owns what (state the scale, such as one coin per 1,000 tokens) |
 | Ticket | `ticket(text, kind, empty=)` | Shares, receipts, claims; `empty=True` for one that wasn't minted |
