@@ -1,0 +1,42 @@
+0.8.30+commit.73712a01.Emscripten.clang
+{ viaIR: false, enabled: false, result: 84n }
+[[55,"ADD",[2755982825,71,4,32,4]],[222,"ADD",[2755982825,71,66,36,4,0,0,227,36,0,4]],[347,"ADD",[2755982825,71,7,0,7,7,115,5,7,0,5,7]],[398,"MUL",[2755982825,71,7,0,7,12,129,12,7,0,12,7]],[256,"ADD",[2755982825,84,84,128,0,32,128]],[264,"ADD",[2755982825,84,84,128,160,270,0,128]],[92,"RETURN",[2755982825,32,128]]]
+{ viaIR: false, enabled: false, result: 126n }
+[[55,"ADD",[2755982825,71,4,32,4]],[222,"ADD",[2755982825,71,66,36,4,0,0,227,36,0,4]],[347,"ADD",[2755982825,71,9,0,9,9,115,5,9,0,5,9]],[398,"MUL",[2755982825,71,9,0,9,14,129,14,9,0,14,9]],[256,"ADD",[2755982825,84,126,128,0,32,128]],[264,"ADD",[2755982825,84,126,128,160,270,0,128]],[92,"RETURN",[2755982825,32,128]]]
+CompilerError: Stack too deep. Try compiling with `--via-ir` (cli) or the equivalent `viaIR: true` (standard JSON) while enabling the optimizer. Otherwise, try removing local variables.
+ --> Example.sol:2:8:
+  |
+2 | return x[0] + x[1] + x[2] + x[3] + x[4] + x[5] + x[6] + x[7] + x[8] + x[9] + x[10] + x[11] + x[12] + x[13] + x[14] + x[15];
+  |        ^
+CompilerError: Stack too deep. Try compiling with `--via-ir` (cli) or the equivalent `viaIR: true` (standard JSON) while enabling the optimizer. Otherwise, try removing local variables.
+ --> Example.sol:2:8:
+  |
+2 | return x[0] + x[1] + x[2] + x[3] + x[4] + x[5] + x[6] + x[7] + x[8] + x[9] + x[10] + x[11] + x[12] + x[13] + x[14] + x[15];
+  |        ^
+{ viaIR: true, enabled: true, result: 136n }
+{ viaIR: false, enabled: false, result: 136n }
+terms 12
+{ viaIR: false, enabled: false, result: 78n }
+terms 13
+{ viaIR: false, enabled: false, result: 91n }
+terms 14
+{ viaIR: false, enabled: false, result: 105n }
+terms 15
+{ viaIR: false, enabled: false, result: 120n }
+60078060050102 [ 84n ] undefined
+600760050102 [ 12n ] stack underflow
+CompilerError: Stack too deep. Try compiling with `--via-ir` (cli) or the equivalent `viaIR: true` (standard JSON) while enabling the optimizer. Otherwise, try removing local variables.
+ --> Example.sol:8:16:
+  |
+8 |         return x[0] + x[1] + x[2] + x[3]
+  |                ^
+{ viaIR: false, enabled: false, result: 120n }
+{ viaIR: true, enabled: true, result: 136n }
+{ viaIR: false, enabled: false, result: 136n }
+0.9.0+commit.e1c1dafd.Emscripten.clang
+Default osaka Stack too deep
+Default amsterdam Stack too deep
+Optimiser on osaka Stack too deep
+Optimiser on amsterdam Stack too deep
+Optimiser and viaIR on osaka Compiles, new instructions found: 0
+Optimiser and viaIR on amsterdam Compiles, new instructions found: 0
